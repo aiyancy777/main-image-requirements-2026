@@ -1,0 +1,131 @@
+{
+  "verified": "2026-12-22",
+  "source_app": "https://checkmainimage.com/",
+  "platforms": {
+    "amazon": {
+      "name": "Amazon",
+      "minEdge": 1000,
+      "recommended": "2000x2000",
+      "maxEdge": 10000,
+      "background": "RGB 255,255,255",
+      "productFill": 0.85,
+      "square": false,
+      "format": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "maxMB": 10,
+      "source": "https://sellercentral.amazon.com/gp/help/external/1881",
+      "verified": "2026-12-20",
+      "note": "Official Product image requirements (help page 1881). Pure white is mandatory; 85% product fill."
+    },
+    "tiktok": {
+      "name": "TikTok Shop",
+      "minEdge": 600,
+      "recommended": "600x600 minimum (no official recommended size)",
+      "maxEdge": null,
+      "background": "Solid colour, white preferred",
+      "productFill": 0.6,
+      "square": true,
+      "format": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "maxMB": null,
+      "source": "https://www.tiktokshopglobalselling.com/zh-cn/newsroom/detail/079ed796-9809-4598-94d8-039176730296",
+      "verified": "2026-12-20",
+      "note": "SEA cross-border publishing rules + seller university guides (SEA / JP / US / MX). Market and category exceptions apply: MX requires pure white; video cap 100MB (US guide says 5MB); home-textile category >=800x800, recommends 1280x1280."
+    },
+    "shopee": {
+      "name": "Shopee",
+      "minEdge": 500,
+      "recommended": "500x500 minimum (no official recommended size)",
+      "maxEdge": null,
+      "background": "Solid colour, white preferably",
+      "productFill": 0.6,
+      "square": true,
+      "format": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "maxMB": 2,
+      "source": "https://deo.shopeemobile.com/shopee/seller/seller_cms/be030f113137316614579eda0aa354fe/SG%20Mall%20Guidelines%202020.pdf",
+      "verified": "2026-12-20",
+      "note": "Shopee Mall Listing Guidelines + seller education hub (TW) + bulk upload manual. Fill ratio differs by document/market: 60% Mall cover, 70% listing-quality guide, 80% TW seller centre. No official 1024x1024 or 3:4 requirement in first-party sources."
+    },
+    "temu": {
+      "name": "Temu",
+      "minEdge": 800,
+      "recommended": "800x800 minimum (non-apparel); 1340x1785 apparel (3:4)",
+      "maxEdge": null,
+      "background": "Solid colour; pure white recommended",
+      "productFill": null,
+      "square": true,
+      "format": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "maxMB": 3,
+      "source": "https://partner.temu.com/documentation?menu_code=38e79b35d2cb463d85619c1c786dd303&sub_menu_code=d7943785ff2e4185976170f07924256e",
+      "verified": "2026-12-22",
+      "note": "Temu Partner Platform, Developer Guide > Product Listing Instructions: Non-Apparel Carousel Images 3-10, aspect ratio 1:1, width >=800 px, height >=800 px, <=3 MB, JPEG/JPG/PNG; Apparel Carousel Images 3-10, aspect ratio 3:4, width >=1340 px, height >=1785 px, <=3 MB, JPEG/JPG/PNG; Product Description images <=50, aspect ratio >=1:3, width/height >=480 px, <=3 MB; Product Video <=1, <=60 s, >=720P, <=100 MB. The listing documentation fixes no fill ratio and no mandatory background colour - confirm category guidance in Seller Center."
+    },
+    "aliexpress": {
+      "name": "AliExpress",
+      "minEdge": 800,
+      "recommended": "800x800 minimum (ratio 1:1 to 1:1.3)",
+      "maxEdge": null,
+      "background": "White or clean solid background recommended",
+      "productFill": null,
+      "square": false,
+      "aspectMin": 0.75,
+      "aspectMax": 1.02,
+      "format": [
+        "image/jpeg",
+        "image/png"
+      ],
+      "maxMB": 5,
+      "source": "https://rule.aliexpress.com/rule-channels/36963666/289329595",
+      "verified": "2026-12-22",
+      "note": "Global AliExpress product posting specification (rule.aliexpress.com), section 4 Image rules: image ratio between 1:1 and 1:1.3, pixels above 800x800, file size no more than 5 MB, at least 2 images with 5 recommended; white-background and lifestyle images are recommended to improve conversion; SKU images must match the selected SKU. The published rule phrases the size / ratio / 5 MB wording as \"recommended to meet\" (建议满足)."
+    }
+  },
+  "checks": [
+    {
+      "id": "background",
+      "title": "Pure white background",
+      "requirement": "RGB 255,255,255",
+      "reliability": "reliable"
+    },
+    {
+      "id": "size",
+      "title": "Image dimensions",
+      "requirement": "Long edge >= 1000 px (2000x2000 recommended)",
+      "reliability": "reliable"
+    },
+    {
+      "id": "fill",
+      "title": "Product fill ratio",
+      "requirement": "About 85% of the frame",
+      "reliability": "estimate"
+    },
+    {
+      "id": "watermark",
+      "title": "No watermark / text / border",
+      "requirement": "None",
+      "reliability": "review"
+    },
+    {
+      "id": "props",
+      "title": "No extra objects or props",
+      "requirement": "Main image shows the product only",
+      "reliability": "review"
+    },
+    {
+      "id": "file",
+      "title": "Format & file size",
+      "requirement": "JPG or PNG, < 10 MB",
+      "reliability": "reliable"
+    }
+  ]
+}
